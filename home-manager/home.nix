@@ -62,6 +62,7 @@ in
       nvd # package version diff tool
       niv # dependency manager for Nix projects
       # Desktop apps
+      pkgs-unstable.freetube # private youtube client
       # vscode
       # obsidian
       # mpv
