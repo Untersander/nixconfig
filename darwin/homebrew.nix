@@ -108,6 +108,7 @@
         ];
     brews = [
       "anomalyco/tap/opencode-v2"
+      "agda"
       "argocd"
       "argoproj/tap/kubectl-argo-rollouts"
       "blueutil"
