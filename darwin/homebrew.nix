@@ -50,6 +50,7 @@
       "opencloud"
       "orbstack"
       "podman-desktop"
+      "postfinance/tap/topf" # talos orchestrator
       "powershell"
       "proton-mail"
       "proton-meet"
@@ -103,6 +104,7 @@
           "handfish/tap"
           "hashicorp/tap"
           "nikitabobko/tap"
+          "postfinance/tap"
           "rest-sh/tap"
           # "siderolabs/tap"
         ];
